@@ -102,7 +102,7 @@ Built from the approved design pack (`reference/index.html` and `docs/`) as an A
 - **Structured data** (schema.org) on every page: the website, the show (Organization: topics, logo, email, editorial standards, social profiles), the host (Person) and each page.
 - **`/sitemap.xml`**, **`/robots.txt`** (all search engines and AI crawlers welcome) and **`/llms.txt`** (a plain-text briefing for AI assistants, generated from the site's own copy).
 - Share previews: title, description and 1200×630 image for links on social media and messaging apps.
-- **Google Search Console:** domain property verified, sitemap submitted, homepage indexed, indexing requested for Editorial standards. Bing Webmaster Tools skipped (owner's choice).
+- **Google Search Console:** domain property verified, sitemap submitted, homepage indexed, indexing requested for Editorial standards. Bing Webmaster Tools skipped (owner's choice). Privacy, Terms and Editorial standards are expected to be indexed within a few weeks; the two "Page with redirect" entries (bare domain and `http://`) are correct and stay.
 
 ---
 
@@ -133,7 +133,7 @@ All four are in the footer ("Follow and listen") and in the structured data. Eac
 
 ---
 
-## 10. Next steps
+## 10. Next steps (the only open items)
 
 **When the first episode is published**
 
@@ -141,8 +141,7 @@ All four are in the footer ("Follow and listen") and in the structured data. Eac
 2. **Episode pages:** one page per episode with transcript, guest, sources and chapters. This is the main source of search and AI traffic over time.
 3. **First newsletter:** set up Kit's email template with the logo so every issue looks the same.
 
-**Later**
+**Not tied to an episode**
 
-4. **Search Console** check: Privacy, Terms and Editorial standards should show as indexed within a few weeks; the two "redirect" entries are correct and stay.
-5. **Lawyer review** of the privacy policy and terms.
-6. **Trademark** search and registration for the name and logo. After registration, a logo certificate (VMC) can show the logo next to your emails in inboxes (BIMI); the domain's email settings are already strict enough for it.
+4. **Lawyer review** of the privacy policy and terms.
+5. **Trademark** search and registration for the name and logo. After registration, a logo certificate (VMC) can show the logo next to your emails in inboxes (BIMI); the domain's email settings are already strict enough for it.

@@ -9,6 +9,7 @@ What the site still needs from Mehdi, and the record of what has been supplied o
 | 4 | Spotify and Apple Podcasts addresses | Footer "Follow and listen" pills, structured data | Pills left out. Do not link to a platform home page |
 | 12 | Podcast RSS feed address | JSON-LD `PodcastSeries`, "listen" links | Left out |
 | 13 | Episode pages (transcript, guest, sources) | New pages under the site | None. Rule 4: nothing shown as published until it is |
+| 16 | First newsletter: Kit email template with the logo (`brand-exports/kit-email-logo-1200.png`) and brand colours | Kit broadcasts | Set up with the first issue |
 | 14 | Lawyer review of the privacy policy and terms | `/privacy`, `/terms` | Drafted text is live |
 | 15 | Trademark search and registration for the name and logo | Outside the website; also needed for a BIMI logo certificate (VMC) | Not started |
 
