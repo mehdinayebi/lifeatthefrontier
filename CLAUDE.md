@@ -9,9 +9,10 @@ The design is approved. Do not redesign it, restyle it or rewrite its copy unles
 ## Sources of truth, in order
 
 1. Mehdi's later decisions, recorded under "Owner decisions" below and in `docs/change-hero-crossing.md`.
-2. `reference/index.html`: the original single-file build (look and motion).
-3. `docs/design-spec.md`, `docs/motion-spec.md`, `docs/copy.md` (every word), `docs/open-items.md` (what is still missing).
-4. `reference/screenshots/`.
+2. `docs/rulebook.md`: the design rulebook (colour, type scale, spacing, desktop and mobile layout, components, motion, writing). Every change follows it.
+3. `reference/index.html`: the original single-file build (look and motion).
+4. `docs/design-spec.md`, `docs/motion-spec.md`, `docs/copy.md` (every word), `docs/open-items.md` (what is still missing).
+5. `reference/screenshots/`.
 
 Never invent facts, links or copy. Ask Mehdi when something is unclear.
 
@@ -35,6 +36,7 @@ From the owner. They apply to every page, file, email and description, including
 |---|---|
 | Hero crossing: the world swallows the hero text and reveals "What we cover" inside it | `docs/change-hero-crossing.md`, `Hero.astro`, `hero.css`, `motion.js` |
 | Host portrait 144×180 (corner 72 px), tight crop on the face | `host.css`, `public/host/` |
+| Host bio at Body size (17 to 21 px) and placed next to the name (2 Dec 2026) | `host.css` |
 | Footer bottom padding 24 to 40 px | `footer.css` |
 | No publisher line: footer reads "© {year} Life at the Frontier." | `Footer.astro` |
 | Contact email `hello@lifeatthefrontier.com` | `site.ts` |
@@ -71,7 +73,7 @@ From the owner. They apply to every page, file, email and description, including
 
 ## Making a change
 
-1. Edit, then `npm run build`. The build must finish with no errors.
+1. Follow `docs/rulebook.md` (its checklist is in section 13). Edit, then `npm run build`. The build must finish with no errors.
 2. Check with `npx astro preview`: the affected pages at desktop and phone width, reduced motion, and JavaScript off if motion or the hero changed.
 3. Check the copy rules on the output: no em dashes, no rhythm words, no venture names, no invented placeholders.
 4. After big changes, run Lighthouse (all four categories at 95 or more) and axe (no violations).
