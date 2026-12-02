@@ -1,30 +1,33 @@
 # Open items
 
-Things the site needs that Mehdi has not supplied or confirmed. Build around them with visible placeholders. Do not invent any of them. List whatever is still open in your final report.
+What the site still needs from Mehdi, and the record of what has been supplied or decided. Never invent any of these. Updated 2 December 2026.
 
-## Needed before launch
+## Still open
 
 | # | Item | Where it appears | Until then |
 |---|---|---|---|
-| 1 | ~~Contact email address~~ Supplied: hello@lifeatthefrontier.com | Footer, "Partner with us" link, legal pages | Live. The domain still needs an inbox or forwarding to receive mail |
-| 2 | ~~Publishing company name and city~~ Not needed (owner's decision) | Footer legal line | Line now reads "© year Life at the Frontier." |
-| 3 | ~~Newsletter provider~~ Kit, form 10243326, sending domain verified | Newsletter form | Connected in `src/scripts/newsletter.js`; after confirming, Kit redirects to `/confirmed` |
-| 4 | Addresses for each platform the show will really be on. **Supplied:** YouTube (youtube.com/@LifeattheFrontier), X (x.com/lifeatfrontier), Instagram (instagram.com/lifeatfrontier), LinkedIn (linkedin.com/company/lifeatthefrontier). Still open: Spotify, Apple Podcasts | Footer pills | Leave out any pill without a real address. Do not link to a platform home page |
-| 5 | ~~Privacy policy, terms and editorial standards text~~ Drafted 25 Nov 2026 | Three legal pages | Name the newsletter provider in the privacy policy once chosen. A lawyer's review is recommended |
-| 6 | ~~Portrait photograph of the host~~ Supplied | Host section | Now in `public/host/`, cropped to the 96×120 px frame |
+| 4 | Spotify and Apple Podcasts addresses | Footer "Follow and listen" pills, structured data | Pills left out. Do not link to a platform home page |
+| 12 | Podcast RSS feed address | JSON-LD `PodcastSeries`, "listen" links | Left out |
+| 13 | Episode pages (transcript, guest, sources) | New pages under the site | None. Rule 4: nothing shown as published until it is |
+| 14 | Lawyer review of the privacy policy and terms | `/privacy`, `/terms` | Drafted text is live |
+| 15 | Trademark search and registration for the name and logo | Outside the website; also needed for a BIMI logo certificate (VMC) | Not started |
 
-## To confirm with Mehdi
+## Supplied or decided
 
-| # | Question | Default in the build |
+| # | Item | Outcome |
 |---|---|---|
-| 7 | Is "independent" the right word in the footer line? | Keep as written |
-| 8 | Keep the label "The LATF lens", or use "The Frontier lens" so first-time visitors are not faced with an acronym? | Keep "The LATF lens" |
-| 9 | The bio names Deutsche Bank and Bank of America. Is that acceptable to him? | Keep as written |
-| 10 | ~~Analytics~~ Confirmed 2 Dec 2026: Vercel Web Analytics (cookieless, no banner) | Every page, production builds on Vercel only | Enable it in the Vercel project's Analytics tab |
-| 11 | Hosting account and connection of the domain `lifeatthefrontier.com` | Build for any static host |
-| 12 | Podcast feed address, once one exists. It enables podcast structured data (JSON-LD `PodcastSeries`) and "listen" links. | Leave out |
+| 1 | Contact email | `hello@lifeatthefrontier.com` (alias of the Google Workspace user `mehdi@`) |
+| 2 | Publishing company name and city | Not needed. Footer reads "© year Life at the Frontier." |
+| 3 | Newsletter provider | Kit, form `10243326`, sending domain verified, redirect to `/confirmed` |
+| 4 | Platform addresses (part) | YouTube `@LifeattheFrontier`, X `@lifeatfrontier`, LinkedIn `company/lifeatthefrontier`, Instagram `@lifeatfrontier` |
+| 5 | Legal texts | Written in full on 25 Nov 2026; privacy updated 2 Dec 2026 for Kit and analytics |
+| 6 | Host portrait | Supplied; shown at 144×180 |
+| 7 | "Independent" in the footer line | Kept as written (default, never changed) |
+| 8 | "The LATF lens" label | Kept (default, never changed) |
+| 9 | Banks named in the bio | Kept as written (default, never changed) |
+| 10 | Analytics | Vercel Web Analytics, cookieless, enabled 2 Dec 2026 |
+| 11 | Hosting and domain | Vercel (LifeShield AI team, by choice); GoDaddy DNS; main address `www.lifeatthefrontier.com` |
 
-## Not done yet, outside the website
+## Notes
 
-- A trademark search for the name and the logo has not been carried out.
-- There are no licensed photographs. If photographs are added later (for example one per frontier), they must be licensed, and the design would need a new pass.
+- There are no licensed photographs apart from the host portrait. Any photographs added later (for example one per frontier) must be licensed, and the design would need a new pass.
