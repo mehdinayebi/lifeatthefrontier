@@ -68,7 +68,7 @@ Headings end with a full stop coloured tangerine. That full stop is part of the 
 
 - **Label**: Your host
 - **Name (h2)**: Mehdi Nayebi
-- **Bio**: Mehdi worked on structured products at Deutsche Bank and Bank of America, and has founded or co-founded three companies. He brings both lenses to every story: what the evidence really shows, and what it takes to build.
+- **Bio**: Mehdi Nayebi is an entrepreneur and former investment banker whose career spans international finance and building technology companies. Driven by a fascination with human ingenuity and technological progress, he created Life at the Frontier to understand the future through conversations with the people building it. (Replaced by Mehdi on 2 Dec 2026.)
 - **Portrait**: `[Photo]` placeholder until a portrait is supplied. Alt text once supplied: Portrait of Mehdi Nayebi
 
 ## 6. The newsletter

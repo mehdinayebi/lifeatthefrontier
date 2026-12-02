@@ -31,7 +31,7 @@ export function GET() {
     '',
     '## Host',
     '',
-    `${site.host.name}. ${site.host.bio}`,
+    site.host.bio,
     '',
     `## ${site.newsletter.label}`,
     '',

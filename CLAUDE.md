@@ -23,7 +23,7 @@ From the owner. They apply to every page, file, email and description, including
 2. Do not promise a publishing rhythm. No "weekly", "every week", "monthly" or similar.
 3. Do not describe what the show will become. Nothing about future films, funds, events or a roadmap.
 4. Do not show an essay, an episode or the Frontier Test tool as already published until it really is.
-5. Do not name the companies the host founded. The bio in `docs/copy.md` is final.
+5. Do not name the companies the host founded. The bio in `docs/copy.md` (replaced by Mehdi on 2 Dec 2026) is final.
 6. Do not draw or redraw platform logos (YouTube, Spotify, Apple Podcasts, X, LinkedIn, Instagram). Use the labelled text pills.
 7. No em dashes anywhere in the copy. Use commas, colons or full stops.
 8. Text in `[square brackets]` is a placeholder. Never replace one with an invented value.
@@ -44,7 +44,8 @@ From the owner. They apply to every page, file, email and description, including
 | Favicon and app icons: ink symbol and tangerine dot on ivory | `public/favicon.*`, `public/icon-*`, `public/apple-touch-icon.png` |
 | Newsletter on Kit; analytics with Vercel Web Analytics (cookieless) | `newsletter.js`, `Base.astro`, `privacy.astro` |
 | Vercel project stays in the LifeShield AI team | Vercel |
-| Defaults kept for open items 7 to 9 ("independent", "The LATF lens", banks named in the bio) | `docs/open-items.md` |
+| New host bio (2 Dec 2026): entrepreneur and former investment banker; no banks or companies named | `site.ts`, `docs/copy.md` |
+| Defaults kept for open items 7 and 8 ("independent", "The LATF lens") | `docs/open-items.md` |
 
 ## How the site is built
 

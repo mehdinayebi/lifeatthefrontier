@@ -25,7 +25,7 @@ What the site still needs from Mehdi, and the record of what has been supplied o
 | 6 | Host portrait | Supplied; shown at 144×180 |
 | 7 | "Independent" in the footer line | Kept as written (default, never changed) |
 | 8 | "The LATF lens" label | Kept (default, never changed) |
-| 9 | Banks named in the bio | Kept as written (default, never changed) |
+| 9 | Banks named in the bio | Resolved: Mehdi replaced the bio on 2 Dec 2026; no banks are named |
 | 10 | Analytics | Vercel Web Analytics, cookieless, enabled 2 Dec 2026 |
 | 11 | Hosting and domain | Vercel (LifeShield AI team, by choice); GoDaddy DNS; main address `www.lifeatthefrontier.com` |
 

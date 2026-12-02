@@ -121,7 +121,7 @@ export const site = {
   host: {
     label: 'Your host',
     name: 'Mehdi Nayebi',
-    bio: 'Mehdi worked on structured products at Deutsche Bank and Bank of America, and has founded or co-founded three companies. He brings both lenses to every story: what the evidence really shows, and what it takes to build.',
+    bio: 'Mehdi Nayebi is an entrepreneur and former investment banker whose career spans international finance and building technology companies. Driven by a fascination with human ingenuity and technological progress, he created Life at the Frontier to understand the future through conversations with the people building it.',
     /** Path under public/ once a portrait is supplied (open item 6). Empty shows the placeholder block. */
     portrait: '/host/mehdi-nayebi-288.jpg',
     /** Sharper copy for high-density screens. */
