@@ -195,8 +195,8 @@ export const site = {
   seo: {
     /** Pages listed in the sitemap, with the date their content last changed. */
     pages: [
-      { path: '/', updated: '2026-11-25' },
-      { path: '/editorial-standards', updated: '2026-11-25' },
+      { path: '/', updated: '2026-12-02' },
+      { path: '/editorial-standards', updated: '2026-12-02' },
       { path: '/privacy', updated: '2026-12-02' },
       { path: '/terms', updated: '2026-11-25' },
     ],
