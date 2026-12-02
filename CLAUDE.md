@@ -47,7 +47,8 @@ From the owner. They apply to every page, file, email and description, including
 | Newsletter on Kit; analytics with Vercel Web Analytics (cookieless) | `newsletter.js`, `Base.astro`, `privacy.astro` |
 | Vercel project stays in the LifeShield AI team | Vercel |
 | New host bio (2 Dec 2026): entrepreneur and former investment banker; no banks or companies named | `site.ts`, `docs/copy.md` |
-| Defaults kept for open items 7 and 8 ("independent", "The LATF lens") | `docs/open-items.md` |
+| New footer line (2 Dec 2026): "Exploring the businesses turning scientific and technological breakthroughs into reality, and the lives of the people building them." Editorial standards intro matches | `site.ts`, `editorial-standards.astro`, `docs/copy.md` |
+| Default kept for open item 8 ("The LATF lens") | `docs/open-items.md` |
 
 ## How the site is built
 

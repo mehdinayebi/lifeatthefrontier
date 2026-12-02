@@ -13,7 +13,7 @@ export function GET() {
     '',
     `> ${site.meta.description}`,
     '',
-    `${site.name} (${site.shortName}) is ${site.footer.line.charAt(0).toLowerCase()}${site.footer.line.slice(1)} ${f.lead}`,
+    `${site.name} (${site.shortName}): ${site.footer.line} ${f.lead}`,
     '',
     `## ${f.heading}`,
     '',

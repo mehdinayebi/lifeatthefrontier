@@ -23,7 +23,7 @@ What the site still needs from Mehdi, and the record of what has been supplied o
 | 4 | Platform addresses (part) | YouTube `@LifeattheFrontier`, X `@lifeatfrontier`, LinkedIn `company/lifeatthefrontier`, Instagram `@lifeatfrontier` |
 | 5 | Legal texts | Written in full on 25 Nov 2026; privacy updated 2 Dec 2026 for Kit and analytics |
 | 6 | Host portrait | Supplied; shown at 144×180 |
-| 7 | "Independent" in the footer line | Kept as written (default, never changed) |
+| 7 | "Independent" in the footer line | Resolved: Mehdi replaced the footer line on 2 Dec 2026 |
 | 8 | "The LATF lens" label | Kept (default, never changed) |
 | 9 | Banks named in the bio | Resolved: Mehdi replaced the bio on 2 Dec 2026; no banks are named |
 | 10 | Analytics | Vercel Web Analytics, cookieless, enabled 2 Dec 2026 |

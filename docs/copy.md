@@ -93,7 +93,7 @@ Headings end with a full stop coloured tangerine. That full stop is part of the 
 ## 7. Footer
 
 - **Logo link**: symbol plus "Life at the Frontier". Accessible name: Life at the Frontier, back to top
-- **Line under the logo**: An independent podcast about the breakthroughs transforming our world, and the people behind them. Created and hosted by Mehdi Nayebi.
+- **Line under the logo**: Exploring the businesses turning scientific and technological breakthroughs into reality, and the lives of the people building them. Created and hosted by Mehdi Nayebi. (Changed by Mehdi on 2 Dec 2026.)
 
 | Column label | Items |
 |---|---|

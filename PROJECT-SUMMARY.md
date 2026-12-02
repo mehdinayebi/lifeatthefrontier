@@ -84,7 +84,7 @@ Bing Webmaster Tools: skipped (owner's choice).
 | 24 Nov 2026 | Site built from the design pack; own GitHub repository created; deployed on Vercel; domain pointed from GoDaddy; Search Console verified; sitemap submitted |
 | 25 Nov 2026 | Host portrait; legal pages written; hero crossing reworked; search and AI visibility; X and Instagram linked; Google Workspace email with DKIM; Kit newsletter connected, sending domain verified, confirmation email branded, `/confirmed` page; new favicon; YouTube linked |
 | 26 Nov 2026 | LinkedIn linked |
-| 2 Dec 2026 | New host bio, set at body size; design rulebook written; Vercel Web Analytics added; Kit billing checked; social profiles link back to the site; Editorial standards submitted for indexing; iPhone check done; documentation brought up to date |
+| 2 Dec 2026 | New host bio, set at body size; new footer line; design rulebook written; Vercel Web Analytics added; Kit billing checked; social profiles link back to the site; Editorial standards submitted for indexing; iPhone check done; documentation brought up to date |
 
 ---
 
@@ -141,7 +141,8 @@ With reduced motion, or with JavaScript off, the page is complete and static.
 - Terms allow AI training (for AI visibility); synthetic voices and likenesses still banned.
 - Main address is `www.lifeatthefrontier.com`.
 - New host bio written by Mehdi (2 Dec 2026); no banks or companies named. Shown at the standard body size (21 px desktop, 17 px mobile), in the right-hand column aligned with the newsletter form.
-- Defaults kept: "independent" in the footer, the label "The LATF lens".
+- New footer line (2 Dec 2026): "Exploring the businesses turning scientific and technological breakthroughs into reality, and the lives of the people building them."
+- Default kept: the label "The LATF lens".
 
 ---
 

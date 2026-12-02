@@ -154,7 +154,7 @@ export const site = {
 
   footer: {
     logoLabel: 'Life at the Frontier, back to top',
-    line: 'An independent podcast about the breakthroughs transforming our world, and the people behind them. Created and hosted by Mehdi Nayebi.',
+    line: 'Exploring the businesses turning scientific and technological breakthroughs into reality, and the lives of the people building them. Created and hosted by Mehdi Nayebi.',
     explore: {
       label: 'Explore',
       links: [
