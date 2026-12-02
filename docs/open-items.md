@@ -20,7 +20,7 @@ Things the site needs that Mehdi has not supplied or confirmed. Build around the
 | 7 | Is "independent" the right word in the footer line? | Keep as written |
 | 8 | Keep the label "The LATF lens", or use "The Frontier lens" so first-time visitors are not faced with an acronym? | Keep "The LATF lens" |
 | 9 | The bio names Deutsche Bank and Bank of America. Is that acceptable to him? | Keep as written |
-| 10 | Analytics. He uses PostHog on other projects. If wanted here, load it without cookies so no consent banner is needed, and only after he confirms. | No analytics |
+| 10 | ~~Analytics~~ Confirmed 2 Dec 2026: Vercel Web Analytics (cookieless, no banner) | Every page, production builds on Vercel only | Enable it in the Vercel project's Analytics tab |
 | 11 | Hosting account and connection of the domain `lifeatthefrontier.com` | Build for any static host |
 | 12 | Podcast feed address, once one exists. It enables podcast structured data (JSON-LD `PodcastSeries`) and "listen" links. | Leave out |
 

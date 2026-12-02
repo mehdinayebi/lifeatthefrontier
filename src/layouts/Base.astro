@@ -20,6 +20,9 @@ const {
   noindex = false,
   skipTo = 'content',
 } = Astro.props;
+/* Vercel Web Analytics: cookieless visit counts. Only in builds made on Vercel, so local
+   previews never request a script that does not exist there. */
+const analytics = import.meta.env.PROD && !!process.env.VERCEL;
 const m = site.meta;
 const canonical = path ? new URL(path, site.url).href : undefined;
 const ogImage = new URL(m.ogImage, site.url).href;
@@ -122,6 +125,12 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     <meta name="twitter:image:alt" content={site.name} />
 
     <script type="application/ld+json" set:html={jsonLd} />
+    {analytics && (
+      <>
+        <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+        <script is:inline defer src="/_vercel/insights/script.js"></script>
+      </>
+    )}
   </head>
   <body>
     <div id="top" class="lf">

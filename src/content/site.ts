@@ -197,7 +197,7 @@ export const site = {
     pages: [
       { path: '/', updated: '2026-11-25' },
       { path: '/editorial-standards', updated: '2026-11-25' },
-      { path: '/privacy', updated: '2026-11-25' },
+      { path: '/privacy', updated: '2026-12-02' },
       { path: '/terms', updated: '2026-11-25' },
     ],
     /** Subjects the show covers, from the frontier descriptions. Helps search engines and AI assistants place the show. */
