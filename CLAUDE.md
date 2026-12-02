@@ -36,7 +36,7 @@ From the owner. They apply to every page, file, email and description, including
 |---|---|
 | Hero crossing: the world swallows the hero text and reveals "What we cover" inside it | `docs/change-hero-crossing.md`, `Hero.astro`, `hero.css`, `motion.js` |
 | Host portrait 144×180 (corner 72 px), tight crop on the face | `host.css`, `public/host/` |
-| Host bio at Body size (17 to 21 px) and placed next to the name (2 Dec 2026) | `host.css` |
+| Host section on the newsletter's two-column grid; bio at Body size (17 to 21 px), max 640 px (2 Dec 2026) | `Host.astro`, `host.css` |
 | Footer bottom padding 24 to 40 px | `footer.css` |
 | No publisher line: footer reads "© {year} Life at the Frontier." | `Footer.astro` |
 | Contact email `hello@lifeatthefrontier.com` | `site.ts` |

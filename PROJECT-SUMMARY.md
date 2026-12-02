@@ -140,7 +140,7 @@ With reduced motion, or with JavaScript off, the page is complete and static.
 - Legal pages written in full.
 - Terms allow AI training (for AI visibility); synthetic voices and likenesses still banned.
 - Main address is `www.lifeatthefrontier.com`.
-- New host bio written by Mehdi (2 Dec 2026); no banks or companies named. Shown at the standard body size (21 px desktop, 17 px mobile), next to the name.
+- New host bio written by Mehdi (2 Dec 2026); no banks or companies named. Shown at the standard body size (21 px desktop, 17 px mobile), in the right-hand column aligned with the newsletter form.
 - Defaults kept: "independent" in the footer, the label "The LATF lens".
 
 ---

@@ -100,7 +100,7 @@ The foundational rules for how Life at the Frontier looks, moves and reads, on d
 - **All running text uses Body** (17 to 21 px). Nothing a visitor reads as a paragraph goes below 17 px on any screen *(new, 2 Dec 2026: the host bio had been fixed at 17 px)*.
 - 13 to 16 px is only for labels, notes, the footer and the legal line.
 - Headings: sentence case, one `h1` per page, no skipped levels, `text-wrap: balance`. Section headings end with a **tangerine full stop**, set as its own span.
-- Paragraphs: `text-wrap: pretty`. Line length: lead 640 px max, lens paragraph 520 px, host bio 760 px (roughly 60 to 75 characters).
+- Paragraphs: `text-wrap: pretty`. Line length: lead 640 px max, lens paragraph 520 px, host bio 640 px (roughly 60 to 75 characters).
 - Section labels: JetBrains Mono, upper case, preceded by a tangerine dot (0.62em, 0.75em gap).
 - No italics, no all-caps outside labels, no underlines except links on hover and links inside paragraphs.
 
@@ -137,7 +137,7 @@ Label → 20 px → heading → 24 px → lead → 40 to 72 px (clamp(40, 5vw, 7
 | Frontiers | Three columns: numeral 56 px · name · description up to 420 px | Two columns: numeral 44 px · name with description under it |
 | Lens | Two columns (min 340 px each); curve box right-aligned, max 640 px, 16:11 | One column, curve under the text |
 | Frontier Test | Four blocks in a row (min 250 px each) | Two, then one per row |
-| Host | One row: portrait · label and name · bio | Portrait, then name, then bio |
+| Host | Two columns on the newsletter grid (min 360 px each): portrait and name left; bio right (max 640 px), starting where the sign-up form starts *(2 Dec 2026)* | Portrait, then name, then bio |
 | Newsletter | Paragraph left, form right (min 360 px each) | Stacked |
 | Footer | Four columns (min 220 px each) | One column |
 
@@ -254,6 +254,7 @@ Label → 20 px → heading → 24 px → lead → 40 to 72 px (clamp(40, 5vw, 7
 ## 13. Checklist for any change or new page
 
 - [ ] Uses only the three colours, the two typefaces and the type scale above.
+- [ ] Two-column content uses the shared grid (`auto-fit`, min 360 px, 64 px gap), so right-hand columns line up from section to section.
 - [ ] Running text is Body size (17 to 21 px); nothing a visitor reads as a paragraph is below 17 px.
 - [ ] Checked at 1440, 1024, 390 and 320 px wide: no horizontal scroll, layout folds as in section 5.
 - [ ] Headings end with a tangerine full stop; one `h1`.

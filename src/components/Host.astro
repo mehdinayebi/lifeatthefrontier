@@ -6,6 +6,7 @@ const h = site.host;
 <section id="host" class="lf-host-sec lf-ivory" aria-labelledby="host-h">
   <span class="lf-arc" aria-hidden="true" data-in></span>
   <div class="lf-host">
+    <div class="lf-host-who">
     {h.portrait ? (
       <div class="lf-portrait"><img src={h.portrait} srcset={`${h.portrait} 2x, ${h.portrait3x} 3x`} alt={h.portraitAlt} width="144" height="180" loading="lazy" decoding="async" /></div>
     ) : (
@@ -14,6 +15,7 @@ const h = site.host;
     <div class="lf-host-id">
       <div class="lf-kick">{h.label}</div>
       <h2 id="host-h" class="lf-hostname">{h.name}</h2>
+    </div>
     </div>
     <p class="lf-bio lf-host-bio">{h.bio}</p>
   </div>
